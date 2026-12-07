@@ -27,6 +27,11 @@
    "type": "image",
    "image": "assets/oferta-1.png",
    "bg": "#ffffff"
+  },
+  {
+   "type": "image",
+   "image": "assets/novidade-sanduiches.png",
+   "bg": "#ffffff"
   }
  ]
 }
